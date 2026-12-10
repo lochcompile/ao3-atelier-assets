@@ -1,0 +1,22 @@
+/* ==========================================================
+   MELODY PICNIC · skin filha MOBILE · v0.1.0-exp · 2026-12-10
+   Instalar como skin separada: Parent only + mídia
+   "only screen and (max-width: 42em)". Depois adicionar como
+   Parent Skin da Melody Picnic principal.
+   Seletores com "body" na frente: as skins-mãe carregam ANTES
+   da principal, então precisam de mais especificidade para vencer.
+   ========================================================== */
+:root {
+  --fundo: #fff4f7;
+}
+body #header {
+  background: var(--fundo) url(https://raw.githubusercontent.com/lochcompile/ao3-atelier-assets/claude/project-thread-6ha6xb/skin02-mymelody/mymelody_banner_mobile_900x480.jpg) no-repeat center top;
+  background-size: 100% auto;
+}
+body #header .heading { margin: 0.5em auto 0 0.5em; }
+body #header .heading a { width: 250px; background-size: 250px auto; height: 32px; }
+body #header .primary { margin: 30% 0 0 0; border-radius: 22px; }
+body #main h2.heading { font-size: 1.35em; }
+body li.blurb { padding: 0.6em; border-radius: 18px; }
+body .blurb dl.stats { float: none; text-align: left; }
+body #chapters .userstuff, body .preface .userstuff { padding: 1em; border-radius: 16px; }
