@@ -1,5 +1,5 @@
 # Melody Picnic · Site Skin para o AO3 (My Melody kawaii)
-Versão 0.1.0-exp · 2026-12-10 · AO3 Skin Atelier
+Versão 0.1.1-exp · 2026-12-10 · AO3 Skin Atelier
 
 Toalha de piquenique xadrez rosa, morangos, nuvens e a My Melody com cestinha. Troca o logo do AO3, o banner, o fundo do site inteiro e a fonte (arredondada, do próprio aparelho). Cantos redondos, tags em pílula, menu em cápsula rosa.
 

@@ -1,11 +1,13 @@
 /* ==========================================================
    AO3 Skin Atelier · Skin 02 · MELODY PICNIC (My Melody kawaii)
-   v0.1.0-exp · 2026-12-10 · EXPERIMENTAL · ainda não testada no AO3
+   v0.1.1-exp · 2026-12-10 · EXPERIMENTAL · v0.1.0 testada no AO3 (Chrome Android) e aprovada
    Direção B Gingham Picnic (escolhida pelo Eiichi), versão mais rosada.
    Troca o logo do AO3, o banner, o fundo (xadrez vichy só com
    gradiente) e a fonte (pilha arredondada do aparelho).
    Contrastes (WCAG): tinta/fundo 10.1 · links/branco 5.65 ·
-   menu branco/#C8427C 4.64 · tinta/rosa 6.0.
+   menu tinta/#F9B4CF 6.6 · tinta/rosa 6.0.
+   v0.1.1: menu e rodapé rosa-claro com texto escuro (pedido do
+   Eiichi: "tá muito escuro"); home (.splash) sem vermelho/cinza.
    My Melody © Sanrio: uso pessoal.
    ========================================================== */
 :root {
@@ -13,7 +15,7 @@
   --tinta: #5a2e36; --tinta-suave: #7a4a52; --titulo: #b8336a;
   --link: #b8336a; --link-visto: #8a3a62;
   --rosa: #f7a8c8; --rosa-claro: #ffe3ec; --borda: #f4bfcd; --sombra: #f7c9d6;
-  --menu: #c8427c; --menu-sombra: #a8336a; --menu-texto: #ffffff;
+  --menu: #f9b4cf; --menu-sombra: #ec93b9; --menu-texto: #5a2e36;
   --pilula: #fff4f7; --aviso: #ffd1dc; --botao: #ffffff; --botao-sombra: 0 3px 0 #f4bfcd;
   --foco: #8a3a62;
 }
@@ -101,6 +103,9 @@ h1, h2, h3, h4, h5, h6, .heading {
   background: var(--placa);
   color: var(--tinta);
   border-radius: 20px;
+}
+#header .primary .dropdown a:focus, #header .primary .open a:focus {
+  color: var(--tinta);
 }
 #header .menu, #small_login {
   background: #ffffff;
@@ -239,3 +244,26 @@ body {
 li.blurb { border: 2px dashed var(--rosa); }
 #main h2.heading:before { content: url(https://raw.githubusercontent.com/lochcompile/ao3-atelier-assets/claude/project-thread-6ha6xb/skin02-mymelody/ico_morango.png); }
 .tags li.characters a.tag { background: #e9f5e4; }
+
+/* ---------- 14 · página inicial (v0.1.1) ---------- */
+.splash .module h3 {
+  color: var(--titulo);
+  border-bottom: 2px dashed var(--rosa);
+}
+.splash .browse li a:before {
+  color: var(--titulo);
+}
+.splash .favorite li:nth-of-type(odd) a {
+  background: var(--rosa-claro);
+  border-radius: 14px;
+}
+.splash .favorite a {
+  border-radius: 14px;
+}
+.splash .favorite li:nth-of-type(odd) a:hover, .splash .favorite li:nth-of-type(odd) a:focus, .splash .favorite a:hover {
+  background: var(--rosa);
+  color: var(--tinta);
+}
+.splash .news li {
+  border-bottom: 2px dotted var(--borda);
+}

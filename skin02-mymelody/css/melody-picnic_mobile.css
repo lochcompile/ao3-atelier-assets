@@ -1,5 +1,5 @@
 /* ==========================================================
-   MELODY PICNIC · skin filha MOBILE · v0.1.0-exp · 2026-12-10
+   MELODY PICNIC · skin filha MOBILE · v0.1.1-exp · 2026-12-10
    Instalar como skin separada: Parent only + mídia
    "only screen and (max-width: 42em)". Depois adicionar como
    Parent Skin da Melody Picnic principal.
@@ -8,6 +8,9 @@
    ========================================================== */
 :root {
   --fundo: #fff4f7;
+}
+body #outer {
+  background: transparent;  /* v0.1.1: o AO3 pinta #outer de branco no celular e escondia o xadrez */
 }
 body #header {
   background: var(--fundo) url(https://raw.githubusercontent.com/lochcompile/ao3-atelier-assets/claude/project-thread-6ha6xb/skin02-mymelody/mymelody_banner_mobile_900x480.jpg) no-repeat center top;
