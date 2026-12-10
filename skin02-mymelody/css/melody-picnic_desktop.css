@@ -1,6 +1,6 @@
 /* ==========================================================
    AO3 Skin Atelier · Skin 02 · MELODY PICNIC (My Melody kawaii)
-   v0.1.1-exp · 2026-12-10 · EXPERIMENTAL · v0.1.0 testada no AO3 (Chrome Android) e aprovada
+   v0.1.2-exp · 2026-12-10 · EXPERIMENTAL · v0.1.0 testada no AO3 (Chrome Android) e aprovada
    Direção B Gingham Picnic (escolhida pelo Eiichi), versão mais rosada.
    Troca o logo do AO3, o banner, o fundo (xadrez vichy só com
    gradiente) e a fonte (pilha arredondada do aparelho).
@@ -8,6 +8,8 @@
    menu tinta/#F9B4CF 6.6 · tinta/rosa 6.0.
    v0.1.1: menu e rodapé rosa-claro com texto escuro (pedido do
    Eiichi: "tá muito escuro"); home (.splash) sem vermelho/cinza.
+   v0.1.2: formulários e painel de filtros rosa (o AO3 pinta
+   fieldset/form dl de cinza #ddd com sombra interna).
    My Melody © Sanrio: uso pessoal.
    ========================================================== */
 :root {
@@ -266,4 +268,43 @@ li.blurb { border: 2px dashed var(--rosa); }
 }
 .splash .news li {
   border-bottom: 2px dotted var(--borda);
+}
+
+/* ---------- 15 · formulários e painel de filtros (v0.1.2) ---------- */
+fieldset, form dl, fieldset dl dl, fieldset fieldset fieldset, fieldset fieldset dl dl, dd.hideme, form blockquote.userstuff {
+  background: var(--rosa-claro);
+  border: 2px solid var(--borda);
+  border-radius: 20px;
+  box-shadow: none;
+}
+fieldset fieldset, fieldset dl dl, form blockquote.userstuff {
+  background: #ffffff;
+}
+fieldset dl, fieldset.actions, fieldset dl fieldset dl {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+form.filters fieldset, form.filters dl {
+  background: var(--rosa-claro);
+  border-color: var(--borda);
+}
+.filters dl dl {
+  background: transparent;
+  border: 0;
+}
+.filters dt, .filters .group dt {
+  border-bottom: 2px dotted var(--borda);
+}
+.filters .expander {
+  color: var(--tinta);
+}
+.filters .indicator:before {
+  background: #ffffff;
+  background-image: none;
+  color: var(--rosa);
+  border-color: var(--rosa);
+}
+.filters .group dt.bookmarker {
+  border-top: 2px dotted var(--borda);
 }
