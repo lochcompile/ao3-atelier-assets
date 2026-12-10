@@ -1,0 +1,27 @@
+/* ==========================================================
+   BIG KITTY · skin filha MOBILE · v0.1.1-exp · 2026-12-10
+   Instalar como skin separada, marcar "Parent only" e a mídia
+   "only screen and (max-width: 42em)"; depois adicioná-la como
+   Parent Skin da Big Kitty principal.
+   Problema que resolve: no celular o menu cobria o título
+   "big kitty". Aqui o banner mobile (900x480) desce para baixo
+   do menu, ocupando a largura toda.
+   ========================================================== */
+#header {
+  background: #fff6e8 url(https://raw.githubusercontent.com/lochcompile/ao3-atelier-assets/main/skin01-creed-bigkitty/bigkitty_banner_mobile_900x480.jpg) no-repeat center bottom;
+  background-size: 100% auto;
+  min-height: 0;
+  padding-bottom: 54%;
+}
+#header .primary {
+  margin: 0;
+  border-radius: 22px;
+}
+li.blurb {
+  border-radius: 16px;
+  box-shadow: 3px 4px 0 #f2dcc6;
+}
+#chapters .userstuff, .preface .userstuff {
+  padding: 1em;
+  border-radius: 16px;
+}

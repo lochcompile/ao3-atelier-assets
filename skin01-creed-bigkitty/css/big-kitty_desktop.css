@@ -1,0 +1,314 @@
+/* ==========================================================
+   AO3 Skin Atelier · Skin 01-V3 · BIG KITTY (Victor Creed cute)
+   v0.1.1-exp · 2026-12-10 · EXPERIMENTAL · v0.1.0 testada no AO3 (Android) e aprovada pelo Eiichi
+   Scrapbook claro: creme, cacau, rosa, mel. Cantos arredondados,
+   tags em pílula, menu em cápsula.
+   Já nasce com a camada de contraste completa (lição do teste
+   da Ferida v0.1: o AO3 colore texto e caixas em dezenas de
+   seletores, então mudar só o fundo não basta).
+   Contrastes medidos (WCAG): cacau/creme 11.5 · título rosa
+   escuro/creme 6.3 · pelo/branco 6.0 · cacau/rosa 6.1.
+   ========================================================== */
+
+/* ---------- 1 · tokens ---------- */
+:root {
+  --creme: #fff6e8;
+  --papel: #ffffff;
+  --cacau: #4a2e1c;
+  --rosa: #f2a0a8;
+  --rosa-claro: #fce1e4;
+  --rosa-escuro: #9a3c4c;
+  --mel: #e9a93b;
+  --pelo: #7a5e4a;
+  --salvia: #9dba92;
+  --biscoito: #ffecd6;
+}
+
+/* ---------- 2 · base ---------- */
+body, .toggled form, .dynamic form, .secondary, .dropdown {
+  background: #fff6e8;
+  color: #4a2e1c;
+  font-family: "Trebuchet MS", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+#outer, #inner, #main {
+  background: transparent;
+  color: #4a2e1c;
+}
+a, a:link, a:visited:hover {
+  color: #9a3c4c;
+}
+a:visited {
+  color: #7a4a56;
+}
+a:hover, a:focus {
+  color: #4a2e1c;
+  background: #fce1e4;
+}
+h1, h2, h3, h4, h5, h6, .heading {
+  color: #4a2e1c;
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+}
+
+/* ---------- 3 · cabeçalho ---------- */
+#header {
+  background: #fff6e8 url(https://raw.githubusercontent.com/lochcompile/ao3-atelier-assets/main/skin01-creed-bigkitty/bigkitty_banner_desktop_1920x480.jpg) no-repeat center center;
+  background-size: cover;
+  min-height: 240px;
+}
+#header .heading a, #header a, #header a:visited, #header .user a {
+  color: #4a2e1c;
+}
+#header .user a:hover, #header .user a:focus {
+  color: #9a3c4c;
+}
+#greeting {
+  background: rgba(255,255,255,0.85);
+  border-radius: 18px;
+  padding: 0.25em 0.75em;
+}
+
+/* ---------- 4 · navegação em cápsula ---------- */
+#header .primary {
+  background: #4a2e1c;
+  background-image: none;
+  box-shadow: none;
+  border-radius: 30px;
+  margin: 0 0.5em;
+}
+#header .primary a, #header .primary .open a, #header .primary .dropdown:hover a {
+  color: #fff6e8;
+  font-weight: bold;
+}
+#header .actions a:hover, #header .actions a:focus, #header .dropdown:hover a, #header .open a {
+  background: #f2a0a8;
+  color: #4a2e1c;
+  border-radius: 20px;
+}
+#header .menu, #small_login {
+  background: #ffffff;
+  border: 2px solid #f2a0a8;
+  border-radius: 14px;
+  box-shadow: 0 6px 14px rgba(74,46,28,0.15);
+}
+#header .primary .menu a, #header .dropdown .menu a {
+  color: #4a2e1c;
+  background: transparent;
+}
+#header .dropdown .menu a:hover, #header .dropdown .menu a:focus {
+  background: #fce1e4;
+  color: #4a2e1c;
+}
+#header .search, #header #search input:focus {
+  color: #4a2e1c;
+}
+#header #search .text {
+  background: #ffffff;
+  color: #4a2e1c;
+  border: 2px solid #f2a0a8;
+  border-radius: 18px;
+}
+
+/* ---------- 5 · dashboard ---------- */
+#dashboard a, #dashboard span {
+  color: #4a2e1c;
+  border-radius: 14px;
+}
+#dashboard a:hover {
+  background: #fce1e4;
+  color: #4a2e1c;
+}
+#dashboard .current {
+  background: #f2a0a8;
+  color: #4a2e1c;
+  border-radius: 14px;
+}
+#dashboard ul {
+  border-top: 2px dashed #f2a0a8;
+}
+#dashboard, #dashboard.own {
+  border-top: 5px solid #e9a93b;
+  border-bottom: 5px solid #e9a93b;  /* v0.1.1: o AO3 punha 10px #900 vermelho embaixo (25-media-midsize.css) */
+}
+
+/* ---------- 6 · caixas, listas e cards ---------- */
+.listbox, fieldset fieldset.listbox {
+  background: #ffecd6;
+  border: none;
+  border-radius: 20px;
+}
+.listbox .index {
+  background: transparent;
+}
+.listbox > .heading, .listbox .heading a:visited {
+  color: #4a2e1c;
+}
+li.blurb, fieldset, form dl {
+  border-color: #f6d6c4;
+}
+li.blurb {
+  background: #ffffff;
+  border: 2px solid #f6d6c4;
+  border-radius: 22px;
+  box-shadow: 4px 6px 0 #f2dcc6;
+  margin-bottom: 1em;
+}
+.blurb h4 a:link, .blurb h4 a:visited {
+  color: #9a3c4c;
+}
+.own, .draft, .unread, .child, .unwrangled, .unreviewed {
+  background: #fff1f2;
+}
+.reading h4.viewed, .item dl.visibility, .annotation {
+  background: #ffecd6;
+  color: #4a2e1c;
+}
+.bookmark .count a {
+  color: #9a3c4c;
+}
+dl.stats dt, dl.stats dd, .datetime, .blurb .datetime {
+  color: #7a5e4a;
+}
+
+/* ---------- 7 · tags em pílula ---------- */
+.tags li a.tag, .tags a.tag {
+  color: #4a2e1c;
+  background: #ffecd6;
+  border-radius: 14px;
+  padding: 0.1em 0.6em;
+}
+.tags .warnings a.tag {
+  background: #f2a0a8;
+  color: #4a2e1c;
+  font-weight: bold;
+}
+.tags .relationships a.tag {
+  background: #fce1e4;
+}
+.tags li a.tag:hover {
+  background: #e9a93b;
+  color: #4a2e1c;
+}
+ul.required-tags li {
+  border-radius: 6px;
+}
+
+/* ---------- 8 · avisos do sistema ---------- */
+.notice, .comment_notice, .kudos_notice, ul.notes, .flash {
+  background: #ffffff;
+  color: #4a2e1c;
+  border: 2px solid #9dba92;
+  border-radius: 16px;
+}
+.caution {
+  background: #fff3d6;
+  color: #4a2e1c;
+  border: 2px solid #e9a93b;
+  border-radius: 16px;
+}
+.error, .comment_error, .kudos_error, .alert.flash, .LV_invalid, #proxy-notice {
+  background: #fce1e4;
+  color: #4a2e1c;
+  border: 2px solid #9a3c4c;
+  border-radius: 16px;
+}
+.required, .delete a, span.delete {
+  color: #9a3c4c;
+}
+.announcement .userstuff, .alert .userstuff, .qtip-content {
+  background: #ffffff;
+  color: #4a2e1c;
+}
+.event .userstuff {
+  background: #f2a0a8;
+  background-image: none;
+  color: #4a2e1c;
+}
+
+/* ---------- 9 · botões ---------- */
+.actions a, .actions a:link, .action, .action:link, .actions button, .actions input, input[type="submit"], button, .current, .actions label {
+  background: #ffecd6;
+  color: #4a2e1c;
+  border: 2px solid #f6d6c4;
+  border-radius: 18px;
+  box-shadow: none;
+  background-image: none;
+}
+.actions a:visited, .action:visited, .action a:link, .action a:visited {
+  color: #4a2e1c;
+}
+.actions a:hover, .actions button:hover, .actions input:hover, .actions a:focus, .actions button:focus, .actions input:focus, label.action:hover, .action:hover, .action:focus {
+  background: #f2a0a8;
+  color: #4a2e1c;
+  border-color: #f2a0a8;
+}
+.actions a:active, .current, a.current, a:link.current, .current a:visited {
+  background: #e9a93b;
+  color: #4a2e1c;
+  border-color: #e9a93b;
+}
+#new_kudo input[type="submit"], #kudo_submit {
+  background: #f2a0a8;
+  font-weight: bold;
+}
+
+/* ---------- 10 · formulários e filtros ---------- */
+input, select, textarea {
+  background: #ffffff;
+  color: #4a2e1c;
+  border: 2px solid #f6d6c4;
+  border-radius: 12px;
+}
+.filters .expander, .post .required .warnings, dd.required, .required .autocomplete, .autocomplete .notice {
+  color: #4a2e1c;
+}
+.autocomplete div.dropdown ul {
+  background: #ffffff;
+  color: #4a2e1c;
+  border-radius: 12px;
+}
+.autocomplete .dropdown ul li:hover, .autocomplete .dropdown li.selected {
+  background: #f2a0a8;
+  background-image: none;
+  color: #4a2e1c;
+}
+
+/* ---------- 11 · leitura ---------- */
+#chapters .userstuff, .preface .userstuff {
+  background: #ffffff;
+  color: #3a2416;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.65;
+  border-radius: 22px;
+  padding: 1.5em 2em;
+}
+.userstuff hr {
+  border: none;
+  border-top: 3px dotted #f2a0a8;
+}
+.comment h4.byline {
+  background: #ffecd6;
+  color: #4a2e1c;
+  border-radius: 12px;
+}
+
+/* ---------- 12 · rodapé e modais ---------- */
+#footer {
+  background: #4a2e1c;
+  background-image: none;
+  color: #fff6e8;
+  border-radius: 30px 30px 0 0;
+}
+#footer a, #footer button, #footer .heading {
+  color: #fce1e4;
+}
+#modal, #tos_prompt, #ui-datepicker-div {
+  background: #ffffff;
+  color: #4a2e1c;
+  border-radius: 18px;
+}
+
+/* ---------- 13 · foco visível ---------- */
+a:focus, button:focus, input:focus, select:focus, textarea:focus {
+  outline: 3px solid #e9a93b;
+  outline-offset: 2px;
+}
