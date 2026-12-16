@@ -1,0 +1,33 @@
+/* ==========================================================
+   DOCINHO · versão Pêssego · skin filha MOBILE · v0.2.0-exp · 2026-12-16
+   Instalar como skin separada, marcar "Parent only" e a mídia
+   "only screen and (max-width: 42em)"; depois adicioná-la como
+   Parent Skin da Docinho Pêssego principal.
+   No celular: menu em cápsula na largura toda, cards e capítulo
+   com margem menor para sobrar espaço de leitura.
+   ========================================================== */
+#header {
+  border-radius: 0 0 28px 28px;
+  padding-bottom: 0.4em;
+}
+#header .primary {
+  margin: 0.3em 0.4em 0;
+  border-radius: 28px;
+}
+li.blurb {
+  border-radius: 22px;
+  padding: 0.8em;
+}
+.tags li a.tag, .tags a.tag {
+  line-height: 1.9;
+}
+#chapters .userstuff, .preface .userstuff {
+  padding: 1em 1.1em;
+  border-radius: 22px;
+}
+.actions a, .actions input, input[type="submit"], button {
+  padding: 0.35em 0.9em;
+}
+#footer {
+  border-radius: 28px 28px 0 0;
+}

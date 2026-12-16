@@ -1,0 +1,335 @@
+/* ==========================================================
+   AO3 Skin Atelier · Skin 02 · DOCINHO · versão Pêssego
+   v0.2.0-exp · 2026-12-16 · EXPERIMENTAL
+   Rosinha fofa: degradês suaves, cantos bem arredondados,
+   coraçõezinhos e estrelinhas. Sem imagens: tudo é CSS.
+   Camada de contraste completa (mesma lição da Big Kitty).
+   Contrastes (WCAG): tinta/fundo 8.0 · link/fundo 4.8 ·
+   tinta/acento 8.0 · texto secundário/branco 5.1.
+   ========================================================== */
+
+/* ---------- 1 · base ---------- */
+body {
+  background: #ffdac4 url(https://raw.githubusercontent.com/lochcompile/ao3-atelier-assets/main/skin02-docinho/padroes/docinho-pessego_padrao.png) repeat;
+  background-size: 120px 120px;  /* v0.2: padrão de coraçõezinhos e estrelinhas; se a imagem falhar, fica o rosa liso */
+  color: #4a2a1e;
+  font-family: "Trebuchet MS", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+.toggled form, .dynamic form, .secondary, .dropdown {
+  background: #fff3ea;
+  color: #4a2a1e;
+}
+#outer, #inner, #main {
+  background: transparent;
+  color: #4a2a1e;
+}
+a, a:link, a:visited:hover {
+  color: #a3402a;
+}
+a:visited {
+  color: #7d4a3a;
+}
+a:hover, a:focus {
+  color: #4a2a1e;
+  background: #ffeadd;
+  border-radius: 8px;
+}
+h1, h2, h3, h4, h5, h6, .heading {
+  color: #4a2a1e;
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+}
+h2.heading:before, #main h2:before {
+  content: "\2661 ";
+  color: #f7a8b8;
+}
+
+/* ---------- 2 · cabeçalho em degradê ---------- */
+#header {
+  background: #ffd0b5;
+  background-image: linear-gradient(120deg, #ffd0b5 0%, #ffc6d6 50%, #ffe3b0 100%);
+  border-radius: 0 0 36px 36px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  min-height: 0;
+}
+#header .heading {
+  color: #4a2a1e;
+}
+#header .heading a, #header a, #header a:visited, #header .user a {
+  color: #4a2a1e;
+}
+#header .heading a:after {
+  content: " \2661\2605\2661";
+  color: #ffffff;
+  text-shadow: 0 1px 0 #a3402a;
+}
+#header .logo {
+  border-radius: 50%;
+  background: rgba(255,255,255,0.7);
+}
+#greeting {
+  background: rgba(255,255,255,0.8);
+  border-radius: 24px;
+  padding: 0.25em 0.9em;
+}
+
+/* ---------- 3 · menu em cápsula ---------- */
+#header .primary {
+  background: rgba(255,255,255,0.75);
+  background-image: none;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  border-radius: 40px;
+  margin: 0 0.6em 0.6em;
+}
+#header .primary a, #header .primary .open a, #header .primary .dropdown:hover a {
+  color: #4a2a1e;
+  font-weight: bold;
+}
+#header .actions a:hover, #header .actions a:focus, #header .dropdown:hover a, #header .open a {
+  background: #ffbe9c;
+  color: #4a2a1e;
+  border-radius: 30px;
+}
+#header .menu, #small_login {
+  background: #fff3ea;
+  border: 2px solid #fbd5c0;
+  border-radius: 22px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+#header .primary .menu a, #header .dropdown .menu a {
+  color: #4a2a1e;
+  background: transparent;
+}
+#header .dropdown .menu a:hover, #header .dropdown .menu a:focus {
+  background: #ffeadd;
+  color: #4a2a1e;
+}
+#header .search, #header #search input:focus {
+  color: #4a2a1e;
+}
+#header #search .text {
+  background: #fff3ea;
+  color: #4a2a1e;
+  border: 2px solid #fbd5c0;
+  border-radius: 30px;
+}
+
+/* ---------- 4 · dashboard ---------- */
+#dashboard a, #dashboard span {
+  color: #4a2a1e;
+  border-radius: 20px;
+}
+#dashboard a:hover {
+  background: #ffeadd;
+  color: #4a2a1e;
+}
+#dashboard .current {
+  background: #ffbe9c;
+  color: #4a2a1e;
+  border-radius: 20px;
+}
+#dashboard ul {
+  border-top: 2px dotted #ffbe9c;
+}
+#dashboard, #dashboard.own {
+  border-top: 4px solid #ffbe9c;
+  border-bottom: 4px solid #ffbe9c;  /* tira a borda #900 vermelha do AO3 */
+  border-radius: 24px;
+}
+
+/* ---------- 5 · caixas e cards ---------- */
+.listbox, fieldset fieldset.listbox {
+  background: #ffeadd;
+  background-image: linear-gradient(180deg, #ffeadd 0%, #fff3ea 100%);
+  border: none;
+  border-radius: 28px;
+}
+.listbox .index {
+  background: transparent;
+}
+.listbox > .heading, .listbox .heading a:visited {
+  color: #4a2a1e;
+}
+li.blurb, fieldset, form dl {
+  border-color: #fbd5c0;
+}
+li.blurb {
+  background: #fff3ea;
+  background-image: linear-gradient(180deg, #fff3ea 70%, #ffeadd 100%);
+  border: 2px solid #fbd5c0;
+  border-radius: 28px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.05);
+  margin-bottom: 1em;
+}
+li.blurb .header .heading:before {
+  content: "\2605 ";
+  color: #f7a8b8;
+}
+.blurb h4 a:link, .blurb h4 a:visited {
+  color: #a3402a;
+}
+.own, .draft, .unread, .child, .unwrangled, .unreviewed {
+  background: #ffeadd;
+}
+.reading h4.viewed, .item dl.visibility, .annotation {
+  background: #ffeadd;
+  color: #4a2a1e;
+}
+.bookmark .count a {
+  color: #a3402a;
+}
+dl.stats dt, dl.stats dd, .datetime, .blurb .datetime {
+  color: #86604f;
+}
+
+/* ---------- 6 · tags em pílula ---------- */
+.tags li a.tag, .tags a.tag {
+  color: #4a2a1e;
+  background: #ffeadd;
+  border-radius: 20px;
+  padding: 0.1em 0.7em;
+}
+.tags .warnings a.tag {
+  background: #ffbe9c;
+  color: #4a2a1e;
+  font-weight: bold;
+}
+.tags .relationships a.tag:before {
+  content: "\2661 ";
+  color: #a3402a;
+}
+.tags li a.tag:hover {
+  background: #ffbe9c;
+  color: #4a2a1e;
+}
+ul.required-tags li {
+  border-radius: 10px;
+}
+
+/* ---------- 7 · avisos ---------- */
+.notice, .comment_notice, .kudos_notice, ul.notes, .flash {
+  background: #fff3ea;
+  color: #4a2a1e;
+  border: 2px solid #ffbe9c;
+  border-radius: 22px;
+}
+.caution {
+  background: #fff6dc;
+  color: #4a2a1e;
+  border: 2px solid #f3cf7a;
+  border-radius: 22px;
+}
+.error, .comment_error, .kudos_error, .alert.flash, .LV_invalid, #proxy-notice {
+  background: #ffeadd;
+  color: #4a2a1e;
+  border: 2px solid #a3402a;
+  border-radius: 22px;
+}
+.required, .delete a, span.delete {
+  color: #a3402a;
+}
+.announcement .userstuff, .alert .userstuff, .qtip-content {
+  background: #fff3ea;
+  color: #4a2a1e;
+}
+.event .userstuff {
+  background: #ffbe9c;
+  background-image: none;
+  color: #4a2a1e;
+}
+
+/* ---------- 8 · botões ---------- */
+.actions a, .actions a:link, .action, .action:link, .actions button, .actions input, input[type="submit"], button, .current, .actions label {
+  background: #ffeadd;
+  background-image: linear-gradient(180deg, #fff3ea 0%, #ffeadd 100%);
+  color: #4a2a1e;
+  border: 2px solid #fbd5c0;
+  border-radius: 30px;
+  box-shadow: none;
+}
+.actions a:visited, .action:visited, .action a:link, .action a:visited {
+  color: #4a2a1e;
+}
+.actions a:hover, .actions button:hover, .actions input:hover, .actions a:focus, .actions button:focus, .actions input:focus, label.action:hover, .action:hover, .action:focus {
+  background: #ffbe9c;
+  background-image: none;
+  color: #4a2a1e;
+  border-color: #ffbe9c;
+}
+.actions a:active, .current, a.current, a:link.current, .current a:visited {
+  background: #ffbe9c;
+  background-image: none;
+  color: #4a2a1e;
+  border-color: #ffbe9c;
+}
+#new_kudo input[type="submit"], #kudo_submit {
+  background: #ffbe9c;
+  background-image: linear-gradient(120deg, #ffd0b5 0%, #ffc6d6 100%);
+  font-weight: bold;
+}
+
+/* ---------- 9 · formulários ---------- */
+input, select, textarea {
+  background: #fff3ea;
+  color: #4a2a1e;
+  border: 2px solid #fbd5c0;
+  border-radius: 16px;
+}
+.filters .expander, .post .required .warnings, dd.required, .required .autocomplete, .autocomplete .notice {
+  color: #4a2a1e;
+}
+.autocomplete div.dropdown ul {
+  background: #fff3ea;
+  color: #4a2a1e;
+  border-radius: 16px;
+}
+.autocomplete .dropdown ul li:hover, .autocomplete .dropdown li.selected {
+  background: #ffbe9c;
+  background-image: none;
+  color: #4a2a1e;
+}
+
+/* ---------- 10 · leitura ---------- */
+#chapters .userstuff, .preface .userstuff {
+  background: #ffe8da;  /* v0.2: nada de branco cegador na leitura */
+  color: #4a2a1e;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+  border-radius: 30px;
+  padding: 1.5em 2em;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+.userstuff hr {
+  border: none;
+  border-top: 3px dotted #ffbe9c;
+}
+.comment h4.byline {
+  background: #ffeadd;
+  color: #4a2a1e;
+  border-radius: 18px;
+}
+
+/* ---------- 11 · rodapé e modais ---------- */
+#footer {
+  background: #ffc6d6;
+  background-image: linear-gradient(120deg, #ffe3b0 0%, #ffd0b5 50%, #ffc6d6 100%);
+  color: #4a2a1e;
+  border-radius: 36px 36px 0 0;
+  border-top: none;
+}
+#footer a, #footer button, #footer .heading {
+  color: #4a2a1e;
+}
+#footer .heading:before {
+  content: "\2605 ";
+}
+#modal, #tos_prompt, #ui-datepicker-div {
+  background: #fff3ea;
+  color: #4a2a1e;
+  border-radius: 24px;
+}
+
+/* ---------- 12 · foco visível ---------- */
+a:focus, button:focus, input:focus, select:focus, textarea:focus {
+  outline: 3px solid #a3402a;
+  outline-offset: 2px;
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+  html,body{margin:0}
+  .palco{width:760px;height:980px;position:relative;overflow:hidden;font-family:"Trebuchet MS",Arial,sans-serif;
+    display:flex;align-items:center;justify-content:center}
+  .titulo{position:absolute;top:34px;left:0;right:0;text-align:center;font-weight:bold;font-size:30px;letter-spacing:.5px}
+  .sub{position:absolute;top:76px;left:0;right:0;text-align:center;font-size:15px;opacity:.8}
+  .adesivo{position:absolute;font-size:46px;filter:drop-shadow(0 3px 0 rgba(255,255,255,.9))}
+  .celular{width:380px;height:780px;margin-top:70px;border-radius:52px;background:#fff;padding:12px;
+    box-shadow:0 24px 60px rgba(90,40,80,.22), inset 0 0 0 3px rgba(255,255,255,.8);position:relative}
+  .tela{width:100%;height:100%;border-radius:42px;overflow:hidden;position:relative}
+  .notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:90px;height:22px;border-radius:12px;background:#2a2a2a;z-index:5}
+  .status{height:40px}
+  .rodape-palco{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:13px;opacity:.7}
+  /* estrutura mínima no lugar do CSS base do AO3 */
+  .tela ul{list-style:none;margin:0;padding:0}
+  .tela #header{padding:0 0 4px}
+  .tela #header .heading{margin:0;padding:10px 18px 6px;font-size:22px;font-family:Georgia,serif}
+  .tela #header .heading a{text-decoration:none}
+  .tela #greeting{display:inline-block;margin:0 0 8px 18px;font-size:12px}
+  .tela #header .primary{display:flex;justify-content:space-around;padding:8px 6px}
+  .tela #header .primary a{padding:5px 10px;font-size:13px;text-decoration:none}
+  .tela #main{padding:12px 12px 0}
+  .tela #main h2{font-size:17px;margin:4px 6px 10px}
+  .tela li.blurb{margin:0 0 12px;font-size:12.5px}
+  .tela li.blurb h4{margin:0 0 4px;font-size:15px}
+  .tela li.blurb h4 a{text-decoration:none}
+  .tela .tags{margin:6px 0;display:flex;flex-wrap:wrap;gap:4px}
+  .tela .tags a.tag{text-decoration:none;font-size:11.5px}
+  .tela dl.stats{display:flex;gap:6px;margin:6px 0 0;font-size:11px}
+  .tela dl.stats dt,.tela dl.stats dd{margin:0}
+  .tela .actions{display:flex;gap:8px;margin:10px 0 0}
+  .tela #footer{position:absolute;bottom:0;left:0;right:0;padding:14px 20px 22px;font-size:12px}
+  .tela #footer .heading{font-size:13px;margin:0 0 4px}
+  .tela .actions a{text-decoration:none;font-size:12.5px}
+</style>
+<link rel="stylesheet" id="d"><link rel="stylesheet" id="m">
+</head><body>
+<div class="palco" id="palco">
+  <div class="titulo" id="t"></div>
+  <div class="sub">Docinho · Site Skin para o AO3 no celular · v0.2</div>
+  <div class="adesivo" style="top:150px;left:70px;transform:rotate(-14deg)">🎀</div>
+  <div class="adesivo" style="top:300px;right:66px;transform:rotate(12deg)">💖</div>
+  <div class="adesivo" style="bottom:210px;left:58px;font-size:40px">🌸</div>
+  <div class="adesivo" style="bottom:120px;right:80px;transform:rotate(-8deg)">⭐</div>
+  <div class="adesivo" style="top:520px;left:92px;font-size:30px">✨</div>
+  <div class="adesivo" style="top:170px;right:120px;font-size:28px">🍓</div>
+  <div class="celular"><div class="notch"></div><div class="tela" id="tela">
+    <div class="status"></div>
+    <div id="header">
+      <h1 class="heading"><a href="#">Archive of Our Own</a></h1>
+      <p id="greeting" class="user">Oi, docinho! ♡</p>
+      <ul class="primary actions">
+        <li><a href="#">Fandoms</a></li><li><a href="#">Browse</a></li><li><a href="#">Search</a></li><li><a href="#">About</a></li>
+      </ul>
+    </div>
+    <div id="main">
+      <h2 class="heading">Works (2)</h2>
+      <ul>
+        <li class="blurb"><div class="header"><h4 class="heading"><a href="#">Chá de Morango às Cinco</a></h4></div>
+          <ul class="tags"><li class="relationships"><a class="tag" href="#">Personagem A/Personagem B</a></li><li><a class="tag" href="#">Fluff</a></li><li><a class="tag" href="#">Cozy</a></li></ul>
+          <dl class="stats"><dt>Words:</dt><dd>4,210</dd><dt>Kudos:</dt><dd>812</dd></dl></li>
+        <li class="blurb"><div class="header"><h4 class="heading"><a href="#">Constelação de Bolso</a></h4></div>
+          <ul class="tags"><li class="warnings"><a class="tag" href="#">No Archive Warnings</a></li><li><a class="tag" href="#">Soft</a></li><li><a class="tag" href="#">Estrelinhas</a></li></ul>
+          <dl class="stats"><dt>Words:</dt><dd>2,980</dd><dt>Kudos:</dt><dd>540</dd></dl>
+          <ul class="actions"><li><a href="#">Kudos ♡</a></li><li><a href="#">Bookmark</a></li></ul></li>
+      </ul>
+      <h2 class="heading">Capítulo 1</h2>
+      <div id="chapters"><div class="userstuff" style="font-size:13px">Era uma tarde cor-de-rosa, e o chá ainda estava quente quando a primeira estrela apareceu na janela. Ela contou até três, fez um pedido baixinho e guardou o brilho no bolso do casaco, só por garantia…</div></div>
+    </div>
+    <div id="footer"><h4 class="heading">Archive of Our Own</h4><a href="#">About</a> · <a href="#">Contact</a> · <a href="#">Donate</a></div>
+  </div></div>
+  <div class="rodape-palco">mockup do conceito · não é um print do AO3</div>
+</div>
+<script>
+  const q = new URLSearchParams(location.search), v = q.get('v'), nome = q.get('n');
+  document.getElementById('d').href = `../css/docinho-${v}_desktop.css`;
+  document.getElementById('m').href = `../css/docinho-${v}_mobile.css`;
+  document.getElementById('t').textContent = `♡ Docinho · ${nome} ♡`;
+  const cores = {"rosa-bebe":["#ffd6e6","#fff0f6","#f3dcff","#a3305d"],"lilas":["#e3d3ff","#f7f1ff","#ffdcec","#6a3aa3"],"pessego":["#ffd9c4","#fff4ec","#ffd9e6","#a3402a"]}[v];
+  const base = {"rosa-bebe":"#ffd6e6","lilas":"#e6d8ff","pessego":"#ffdac4"}[v];
+  document.getElementById('tela').style.background = `${base} url(../padroes/docinho-${v}_padrao.png) repeat`;
+  document.getElementById('tela').style.backgroundSize = '120px 120px';
+  const p = document.getElementById('palco');
+  p.style.background = `radial-gradient(circle at 20% 15%, ${cores[1]} 0, transparent 45%), linear-gradient(150deg, ${cores[0]}, ${cores[1]} 50%, ${cores[2]})`;
+  p.style.color = cores[3];
+</script>
+</body></html>
