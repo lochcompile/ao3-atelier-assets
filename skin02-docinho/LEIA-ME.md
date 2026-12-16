@@ -1,7 +1,9 @@
 # Docinho · Site Skin para o AO3 (rosinha kawaii, 3 versões)
-Versão 0.1.0-exp · 2026-12-13 · AO3 Skin Atelier
+Versão 0.2.0-exp · 2026-12-16 · AO3 Skin Atelier
 
-Fofa e suave: fundo e cabeçalho em degradê, cantos bem arredondados, menu e tags em pílula, e coraçõezinhos ♡ e estrelinhas ✦ ★ nos títulos, nos cards e no rodapé. Não usa imagens, é tudo CSS, então não há banner para hospedar.
+Fofa e suave: fundo e cabeçalho em degradê, cantos bem arredondados, menu e tags em pílula, e coraçõezinhos ♡ e estrelinhas ✦ ★ nos títulos, nos cards e no rodapé. O fundo da página é um padrão miudinho de coraçõezinhos, estrelinhas e bolinhas.
+
+**Novidade da v0.2:** chega de branco cegador. O fundo ganhou um rosa (ou lilás, ou pêssego) mais forte com o padrão, e a caixa do capítulo, os cards, os menus e os campos agora são tingidos com a cor da versão, em vez de brancos.
 
 | Versão | Degradê | Enfeites |
 |---|---|---|
@@ -12,8 +14,9 @@ Fofa e suave: fundo e cabeçalho em degradê, cantos bem arredondados, menu e ta
 ## Arquivos
 - `css/docinho-<versão>_desktop.css`: skin principal (escolha uma das três)
 - `css/docinho-<versão>_mobile.css`: skin filha para celular, da mesma versão
+- `padroes/`: os ladrilhos do padrão de fundo (o CSS aponta para eles no GitHub)
 - `mockups/`: prévia de cada versão (mockup, não é um print do AO3)
-- `tools/gerar.py`: gera os 6 CSS a partir das paletas e confere os contrastes; `tools/mockup.html` é a página dos mockups
+- `tools/gerar.py`: gera os 6 CSS a partir das paletas e confere os contrastes; `tools/padrao.html` desenha os ladrilhos e `tools/mockup.html` é a página dos mockups
 
 ## Como instalar (Chrome no Android)
 1. AO3 → Dashboard → **Skins** → **Create Site Skin**.
@@ -26,12 +29,14 @@ Para trocar de versão depois, basta clicar **Use** na outra skin principal.
 ## Contrastes (WCAG, todos AA ou mais)
 | Versão | texto/fundo | link/fundo | texto/botão | texto secundário |
 |---|---|---|---|---|
-| Rosa Bebê | 11.1 | 5.6 | 7.7 | 5.6 |
-| Lilás | 11.4 | 6.1 | 7.6 | 5.9 |
-| Pêssego | 10.7 | 5.3 | 8.0 | 5.5 |
+| Rosa Bebê | 8.3 | 5.1 | 7.7 | 5.0 |
+| Lilás | 8.3 | 5.7 | 7.6 | 5.3 |
+| Pêssego | 8.0 | 4.8 | 8.0 | 5.1 |
 
 ## Limitações conhecidas
 - Ainda não testada no AO3 de verdade: o AO3 pode recusar `linear-gradient` ou os enfeites em `content` ao salvar. Se recusar, a página continua legível (cores sólidas de reserva já estão no CSS).
+- O padrão de fundo só carrega depois que este trabalho entra na branch `main` do repositório. Antes disso, o fundo aparece em rosa liso (sem os desenhos), mas sem branco.
+- Se a fic tiver um Work Skin da autora (fonte ou cores próprias), ele pode mudar o capítulo. No AO3 dá para desligar em **Hide Creator's Style**.
 - Fontes dependem do aparelho (o AO3 não permite fontes web).
 - Os emojis dos mockups (laço, morango etc.) são só da prévia, não aparecem no AO3.
 

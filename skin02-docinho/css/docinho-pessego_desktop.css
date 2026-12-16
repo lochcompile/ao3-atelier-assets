@@ -1,23 +1,22 @@
 /* ==========================================================
    AO3 Skin Atelier · Skin 02 · DOCINHO · versão Pêssego
-   v0.1.0-exp · 2026-12-13 · EXPERIMENTAL
+   v0.2.0-exp · 2026-12-16 · EXPERIMENTAL
    Rosinha fofa: degradês suaves, cantos bem arredondados,
    coraçõezinhos e estrelinhas. Sem imagens: tudo é CSS.
    Camada de contraste completa (mesma lição da Big Kitty).
-   Contrastes (WCAG): tinta/fundo 10.7 · link/fundo 5.3 ·
-   tinta/acento 8.0 · texto secundário/branco 5.5.
+   Contrastes (WCAG): tinta/fundo 8.0 · link/fundo 4.8 ·
+   tinta/acento 8.0 · texto secundário/branco 5.1.
    ========================================================== */
 
 /* ---------- 1 · base ---------- */
 body {
-  background: #fff6ef;
-  background-image: linear-gradient(160deg, #fff6ef 0%, #ffe6d6 55%, #ffe6ef 100%);
-  background-attachment: fixed;
+  background: #ffdac4 url(https://raw.githubusercontent.com/lochcompile/ao3-atelier-assets/main/skin02-docinho/padroes/docinho-pessego_padrao.png) repeat;
+  background-size: 120px 120px;  /* v0.2: padrão de coraçõezinhos e estrelinhas; se a imagem falhar, fica o rosa liso */
   color: #4a2a1e;
   font-family: "Trebuchet MS", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
 .toggled form, .dynamic form, .secondary, .dropdown {
-  background: #ffffff;
+  background: #fff3ea;
   color: #4a2a1e;
 }
 #outer, #inner, #main {
@@ -91,7 +90,7 @@ h2.heading:before, #main h2:before {
   border-radius: 30px;
 }
 #header .menu, #small_login {
-  background: #ffffff;
+  background: #fff3ea;
   border: 2px solid #fbd5c0;
   border-radius: 22px;
   box-shadow: 0 8px 20px rgba(0,0,0,0.08);
@@ -108,7 +107,7 @@ h2.heading:before, #main h2:before {
   color: #4a2a1e;
 }
 #header #search .text {
-  background: #ffffff;
+  background: #fff3ea;
   color: #4a2a1e;
   border: 2px solid #fbd5c0;
   border-radius: 30px;
@@ -140,7 +139,7 @@ h2.heading:before, #main h2:before {
 /* ---------- 5 · caixas e cards ---------- */
 .listbox, fieldset fieldset.listbox {
   background: #ffeadd;
-  background-image: linear-gradient(180deg, #ffeadd 0%, #ffffff 100%);
+  background-image: linear-gradient(180deg, #ffeadd 0%, #fff3ea 100%);
   border: none;
   border-radius: 28px;
 }
@@ -154,8 +153,8 @@ li.blurb, fieldset, form dl {
   border-color: #fbd5c0;
 }
 li.blurb {
-  background: #ffffff;
-  background-image: linear-gradient(180deg, #ffffff 70%, #ffeadd 100%);
+  background: #fff3ea;
+  background-image: linear-gradient(180deg, #fff3ea 70%, #ffeadd 100%);
   border: 2px solid #fbd5c0;
   border-radius: 28px;
   box-shadow: 0 6px 16px rgba(0,0,0,0.05);
@@ -208,7 +207,7 @@ ul.required-tags li {
 
 /* ---------- 7 · avisos ---------- */
 .notice, .comment_notice, .kudos_notice, ul.notes, .flash {
-  background: #ffffff;
+  background: #fff3ea;
   color: #4a2a1e;
   border: 2px solid #ffbe9c;
   border-radius: 22px;
@@ -229,7 +228,7 @@ ul.required-tags li {
   color: #a3402a;
 }
 .announcement .userstuff, .alert .userstuff, .qtip-content {
-  background: #ffffff;
+  background: #fff3ea;
   color: #4a2a1e;
 }
 .event .userstuff {
@@ -241,7 +240,7 @@ ul.required-tags li {
 /* ---------- 8 · botões ---------- */
 .actions a, .actions a:link, .action, .action:link, .actions button, .actions input, input[type="submit"], button, .current, .actions label {
   background: #ffeadd;
-  background-image: linear-gradient(180deg, #ffffff 0%, #ffeadd 100%);
+  background-image: linear-gradient(180deg, #fff3ea 0%, #ffeadd 100%);
   color: #4a2a1e;
   border: 2px solid #fbd5c0;
   border-radius: 30px;
@@ -270,7 +269,7 @@ ul.required-tags li {
 
 /* ---------- 9 · formulários ---------- */
 input, select, textarea {
-  background: #ffffff;
+  background: #fff3ea;
   color: #4a2a1e;
   border: 2px solid #fbd5c0;
   border-radius: 16px;
@@ -279,7 +278,7 @@ input, select, textarea {
   color: #4a2a1e;
 }
 .autocomplete div.dropdown ul {
-  background: #ffffff;
+  background: #fff3ea;
   color: #4a2a1e;
   border-radius: 16px;
 }
@@ -291,7 +290,7 @@ input, select, textarea {
 
 /* ---------- 10 · leitura ---------- */
 #chapters .userstuff, .preface .userstuff {
-  background: #ffffff;
+  background: #ffe8da;  /* v0.2: nada de branco cegador na leitura */
   color: #4a2a1e;
   font-family: Georgia, "Times New Roman", serif;
   line-height: 1.7;
@@ -324,7 +323,7 @@ input, select, textarea {
   content: "\2605 ";
 }
 #modal, #tos_prompt, #ui-datepicker-div {
-  background: #ffffff;
+  background: #fff3ea;
   color: #4a2a1e;
   border-radius: 24px;
 }

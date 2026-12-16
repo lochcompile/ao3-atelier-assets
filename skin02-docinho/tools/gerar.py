@@ -3,28 +3,30 @@ Uso: python3 tools/gerar.py   (rode dentro de skin02-docinho/)
 Também imprime os contrastes WCAG de cada paleta."""
 from pathlib import Path
 
-VERSAO = "0.1.0-exp"
-DATA = "2026-12-13"
+RAW = "https://raw.githubusercontent.com/lochcompile/ao3-atelier-assets/main/skin02-docinho"
+
+VERSAO = "0.2.0-exp"
+DATA = "2026-12-16"
 
 PALETAS = {
     "rosa-bebe": dict(
         nome="Rosa Bebê", enfeite="\\2661", enfeite2="\\2726",   # ♡ ✦
         fundo1="#fff3f8", fundo2="#ffe3ee", fundo3="#fbe6ff",      # rosa → toque lilás
-        papel="#ffffff", tinta="#4a2236", forte="#a3305d", visitado="#7d3f5f",
+        papel="#fff0f6", leitura="#ffe6f0", base="#ffd6e6", motivo1="#ffb8d2", motivo2="#ffffff", motivo3="#f5c4f0", tinta="#4a2236", forte="#a3305d", visitado="#7d3f5f",
         acento="#f7b2cb", claro="#ffe6f0", borda="#f9cfe0", suave="#8a5a70",
         dest="#e9a0d8", grad_a="#ffc2d9", grad_b="#e6c9ff", grad_c="#ffd6c2",
     ),
     "lilas": dict(
         nome="Lilás", enfeite="\\2726", enfeite2="\\2661",           # ✦ ♡
         fundo1="#f8f3ff", fundo2="#ece2ff", fundo3="#ffe8f3",
-        papel="#ffffff", tinta="#33224d", forte="#6a3aa3", visitado="#5d4a80",
+        papel="#f7f1ff", leitura="#efe5ff", base="#e6d8ff", motivo1="#d2baff", motivo2="#ffffff", motivo3="#ffc6e0", tinta="#33224d", forte="#6a3aa3", visitado="#5d4a80",
         acento="#cdb2f2", claro="#f0e8ff", borda="#ddcdf7", suave="#6e5c8a",
         dest="#f2a9c9", grad_a="#d9c2ff", grad_b="#ffc9e0", grad_c="#c9d4ff",
     ),
     "pessego": dict(
         nome="Pêssego", enfeite="\\2661", enfeite2="\\2605",         # ♡ ★
         fundo1="#fff6ef", fundo2="#ffe6d6", fundo3="#ffe6ef",
-        papel="#ffffff", tinta="#4a2a1e", forte="#a3402a", visitado="#7d4a3a",
+        papel="#fff3ea", leitura="#ffe8da", base="#ffdac4", motivo1="#ffbf9e", motivo2="#ffffff", motivo3="#ffc2d2", tinta="#4a2a1e", forte="#a3402a", visitado="#7d4a3a",
         acento="#ffbe9c", claro="#ffeadd", borda="#fbd5c0", suave="#86604f",
         dest="#f7a8b8", grad_a="#ffd0b5", grad_b="#ffc6d6", grad_c="#ffe3b0",
     ),
@@ -43,9 +45,8 @@ DESKTOP = """/* ==========================================================
 
 /* ---------- 1 · base ---------- */
 body {{
-  background: {fundo1};
-  background-image: linear-gradient(160deg, {fundo1} 0%, {fundo2} 55%, {fundo3} 100%);
-  background-attachment: fixed;
+  background: {base} url({raw}/padroes/docinho-{slug}_padrao.png) repeat;
+  background-size: 120px 120px;  /* v0.2: padrão de coraçõezinhos e estrelinhas; se a imagem falhar, fica o rosa liso */
   color: {tinta};
   font-family: "Trebuchet MS", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }}
@@ -324,7 +325,7 @@ input, select, textarea {{
 
 /* ---------- 10 · leitura ---------- */
 #chapters .userstuff, .preface .userstuff {{
-  background: {papel};
+  background: {leitura};  /* v0.2: nada de branco cegador na leitura */
   color: {tinta};
   font-family: Georgia, "Times New Roman", serif;
   line-height: 1.7;
@@ -417,13 +418,13 @@ if __name__ == "__main__":
     base = Path(__file__).resolve().parent.parent
     for slug, p in PALETAS.items():
         c = dict(
-            c_tinta=contraste(p["tinta"], p["fundo2"]),
-            c_forte=min(contraste(p["forte"], p[k]) for k in ("fundo1", "fundo2", "fundo3", "claro")),
+            c_tinta=min(contraste(p["tinta"], p[k]) for k in ("base", "motivo1", "leitura")),
+            c_forte=min(contraste(p["forte"], p[k]) for k in ("base", "leitura", "papel", "claro")),
             c_acento=contraste(p["tinta"], p["acento"]),
             c_suave=contraste(p["suave"], p["papel"]),
         )
         extra = min(contraste(p["tinta"], p[k]) for k in ("grad_a", "grad_b", "grad_c"))
         print(f"{slug:10} {c}  tinta/degradê-cabeçalho {extra}")
-        ctx = dict(p, **c, versao=VERSAO, data=DATA)
+        ctx = dict(p, **c, versao=VERSAO, data=DATA, raw=RAW, slug=slug)
         (base / "css" / f"docinho-{slug}_desktop.css").write_text(DESKTOP.format(**ctx))
         (base / "css" / f"docinho-{slug}_mobile.css").write_text(MOBILE.format(**ctx))

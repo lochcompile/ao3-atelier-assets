@@ -39,7 +39,7 @@
 </head><body>
 <div class="palco" id="palco">
   <div class="titulo" id="t"></div>
-  <div class="sub">Docinho · Site Skin para o AO3 no celular</div>
+  <div class="sub">Docinho · Site Skin para o AO3 no celular · v0.2</div>
   <div class="adesivo" style="top:150px;left:70px;transform:rotate(-14deg)">🎀</div>
   <div class="adesivo" style="top:300px;right:66px;transform:rotate(12deg)">💖</div>
   <div class="adesivo" style="bottom:210px;left:58px;font-size:40px">🌸</div>
@@ -67,7 +67,7 @@
           <ul class="actions"><li><a href="#">Kudos ♡</a></li><li><a href="#">Bookmark</a></li></ul></li>
       </ul>
       <h2 class="heading">Capítulo 1</h2>
-      <div id="chapters"><div class="userstuff" style="font-size:13px">Era uma tarde cor-de-rosa, e o chá ainda estava quente quando a primeira estrela apareceu na janela…</div></div>
+      <div id="chapters"><div class="userstuff" style="font-size:13px">Era uma tarde cor-de-rosa, e o chá ainda estava quente quando a primeira estrela apareceu na janela. Ela contou até três, fez um pedido baixinho e guardou o brilho no bolso do casaco, só por garantia…</div></div>
     </div>
     <div id="footer"><h4 class="heading">Archive of Our Own</h4><a href="#">About</a> · <a href="#">Contact</a> · <a href="#">Donate</a></div>
   </div></div>
@@ -79,8 +79,9 @@
   document.getElementById('m').href = `../css/docinho-${v}_mobile.css`;
   document.getElementById('t').textContent = `♡ Docinho · ${nome} ♡`;
   const cores = {"rosa-bebe":["#ffd6e6","#fff0f6","#f3dcff","#a3305d"],"lilas":["#e3d3ff","#f7f1ff","#ffdcec","#6a3aa3"],"pessego":["#ffd9c4","#fff4ec","#ffd9e6","#a3402a"]}[v];
-  const fundos = {"rosa-bebe":["#fff3f8","#ffe3ee","#fbe6ff"],"lilas":["#f8f3ff","#ece2ff","#ffe8f3"],"pessego":["#fff6ef","#ffe6d6","#ffe6ef"]}[v];
-  document.getElementById('tela').style.background = `linear-gradient(160deg, ${fundos[0]} 0%, ${fundos[1]} 55%, ${fundos[2]} 100%)`;
+  const base = {"rosa-bebe":"#ffd6e6","lilas":"#e6d8ff","pessego":"#ffdac4"}[v];
+  document.getElementById('tela').style.background = `${base} url(../padroes/docinho-${v}_padrao.png) repeat`;
+  document.getElementById('tela').style.backgroundSize = '120px 120px';
   const p = document.getElementById('palco');
   p.style.background = `radial-gradient(circle at 20% 15%, ${cores[1]} 0, transparent 45%), linear-gradient(150deg, ${cores[0]}, ${cores[1]} 50%, ${cores[2]})`;
   p.style.color = cores[3];

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Desenha o ladrilho do padrão (240x240, exibido a 120px). Uso: padrao.html?base=..&m1=..&m2=..&m3=.. -->
+<html><head><meta charset="utf-8"><style>html,body{margin:0}svg{display:block}</style></head><body>
+<svg id="s" width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path id="c" d="M0,6 C-9,-2 -14,-9 -8,-14 C-4,-17 -1,-14 0,-11 C1,-14 4,-17 8,-14 C14,-9 9,-2 0,6Z"/>
+    <path id="e" d="M0,-10 L2.6,-2.6 L10,0 L2.6,2.6 L0,10 L-2.6,2.6 L-10,0 L-2.6,-2.6Z"/>
+  </defs>
+  <rect id="fundo" width="240" height="240"/>
+  <g id="m1"><use href="#c" transform="translate(52,62) rotate(-12)"/><use href="#c" transform="translate(178,178) rotate(10)"/><use href="#c" transform="translate(186,58) rotate(14) scale(.65)"/><use href="#c" transform="translate(58,188) rotate(-8) scale(.65)"/></g>
+  <g id="m2"><use href="#e" transform="translate(120,118) scale(1.2)"/><use href="#e" transform="translate(206,120) scale(.7)"/><use href="#e" transform="translate(120,30) scale(.75)"/><use href="#e" transform="translate(28,124) scale(.6)"/><use href="#e" transform="translate(122,212) scale(.6)"/></g>
+  <g id="m3"><circle cx="92" cy="90" r="3"/><circle cx="150" cy="150" r="3"/><circle cx="150" cy="80" r="2.4"/><circle cx="88" cy="152" r="2.4"/><circle cx="22" cy="28" r="3"/><circle cx="212" cy="214" r="2.4"/></g>
+</svg>
+<script>
+  const q = new URLSearchParams(location.search);
+  document.getElementById('fundo').setAttribute('fill', q.get('base'));
+  for (const k of ['m1','m2','m3']) document.getElementById(k).setAttribute('fill', q.get(k));
+</script></body></html>
